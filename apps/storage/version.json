@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.3",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.3/nuri-inventory-public-1.0.3.apk",
-  "sha256": "10ff4cd5d247bf127734855feaf428355cd92fd44a03dc8ff34e869debd00ea8",
-  "notes": "홈 퀵 버튼 2+3 파스텔 그리드·스캔/원터치 옵션 카드 정리, 배포용 문구 정리(도우미 포근이)",
-  "releaseTag": "storage-v1.0.3",
-  "publishedAt": "2026-12-20T19:35:00+09:00"
+  "version": "1.0.4",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.4/nuri-inventory-public-1.0.4.apk",
+  "sha256": "0328e25478e2311b9941e2fef7c51e6df984bec8755dcb93c2ddb8ef4921b0b9",
+  "notes": "A안 자동 업데이트: 공개 GitHub 릴리스 version.json 기본 주소 내장 — 앱을 열면 새 버전을 스스로 확인. 설정에서 주소를 비우면 기본, 다른 주소를 넣으면 그 주소로 확인.",
+  "releaseTag": "storage-v1.0.4",
+  "publishedAt": "2026-12-20T23:40:00+09:00"
 }
