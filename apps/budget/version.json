@@ -1,0 +1,12 @@
+{
+  "app": "budget",
+  "name": "포근한 가계부",
+  "packageId": "com.nuri.budget.public",
+  "version": "1.0.13",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.13/nuri-budget-public-1.0.13.apk",
+  "sha256": "c8e3a24b50c7c0e01e0ff8b5108db481b8399aee163aadc714c9eae184ae56b1",
+  "notes": "거래 검색·다중 필터·태그, 고정지출·구독 템플릿, 오프라인 영수증 OCR, 3단 저장소",
+  "releaseTag": "budget-v1.0.13",
+  "publishedAt": "2026-12-20T15:09:00+09:00"
+}

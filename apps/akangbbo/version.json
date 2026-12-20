@@ -1,0 +1,12 @@
+{
+  "app": "akangbbo",
+  "name": "아캉뽀",
+  "packageId": "com.nuri.akangbbo",
+  "version": "1.0.8",
+  "versionCode": 9,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.8/nuri-akangbbo-1.0.8.apk",
+  "sha256": "506a3e3c247263fde28c1200249dde5c796a7ab5e2bde50701de7e87eb91e409",
+  "notes": "재입고 알림 문구 교정",
+  "releaseTag": "akangbbo-v1.0.8",
+  "publishedAt": "2026-12-20T16:16:00+09:00"
+}

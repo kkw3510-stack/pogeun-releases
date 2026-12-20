@@ -1,0 +1,12 @@
+{
+  "app": "cielnect",
+  "name": "씨엘넥트",
+  "packageId": "com.nuri.cielnect",
+  "version": "1.0.5",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.5/nuri-cielnect-1.0.5-release.apk",
+  "sha256": "d65a2108671ed584106879bbe0fc850415f1be0c9c324c8dd9833a2878849aa5",
+  "notes": "관리자 업무 상태·최근 오류 요약 추가",
+  "releaseTag": "cielnect-v1.0.5",
+  "publishedAt": "2026-12-20T15:29:00+09:00"
+}

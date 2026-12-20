@@ -1,0 +1,12 @@
+{
+  "app": "app-cleaner",
+  "name": "포근한 정리함",
+  "packageId": "com.nuri.appcleaner",
+  "version": "1.1.2",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.2/pogeun-app-cleaner-1.1.2.apk",
+  "sha256": "9253e28cc539b6c35286358b2c3e6f9ba49dcc6e10449491da7cab1ed20aa740",
+  "notes": "배포판 화면 문구에서 개인 호칭 제거",
+  "releaseTag": "app-cleaner-v1.1.2",
+  "publishedAt": "2026-12-20T19:19:00+09:00"
+}

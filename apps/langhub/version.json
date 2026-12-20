@@ -1,0 +1,12 @@
+{
+  "app": "langhub",
+  "name": "포근한 언어숲",
+  "packageId": "com.nuri.pogeun.langhub",
+  "version": "1.0.2",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.2/pogeun-langhub-1.0.2.apk",
+  "sha256": "256e86d4efcc9933705e8e20a383c1191e74079f3cdb1aa76f0692ed15b9bca3",
+  "notes": "오프라인 복습 스케줄러(SRS)·나만의 단어장·TTS 발음 듣기",
+  "releaseTag": "langhub-v1.0.2",
+  "publishedAt": "2026-12-20T15:29:00+09:00"
+}

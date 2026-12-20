@@ -1,0 +1,12 @@
+{
+  "app": "always-with-me",
+  "name": "언제나 내품에",
+  "packageId": "com.nuri.alwayswithme",
+  "version": "1.1.1",
+  "versionCode": 111,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.1/pogeun-always-with-me-1.1.1.apk",
+  "sha256": "70a49fc9b2cd2821fc411e9ffac6a79c8ef5dee68910057b917d309408957eaa",
+  "notes": "기록 타임라인·다음 일정·오프라인 로컬 저장 폴백",
+  "releaseTag": "always-with-me-v1.1.1",
+  "publishedAt": "2026-12-20T15:29:00+09:00"
+}

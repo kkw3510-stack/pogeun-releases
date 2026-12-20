@@ -1,0 +1,12 @@
+{
+  "app": "storage",
+  "name": "포근한 수납장",
+  "packageId": "com.nuri.pogeun.storage",
+  "version": "1.0.3",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.3/nuri-inventory-public-1.0.3.apk",
+  "sha256": "10ff4cd5d247bf127734855feaf428355cd92fd44a03dc8ff34e869debd00ea8",
+  "notes": "홈 퀵 버튼 2+3 파스텔 그리드·스캔/원터치 옵션 카드 정리, 배포용 문구 정리(도우미 포근이)",
+  "releaseTag": "storage-v1.0.3",
+  "publishedAt": "2026-12-20T19:35:00+09:00"
+}
