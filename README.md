@@ -25,13 +25,13 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.4",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.4/nuri-inventory-public-1.0.4.apk",
+  "version": "1.0.6",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.6/nuri-inventory-public-1.0.6.apk",
   "sha256": "<64자 sha256>",
   "notes": "이번에 바뀐 것",
-  "releaseTag": "storage-v1.0.4",
-  "publishedAt": "2026-12-21T00:00:00+09:00"
+  "releaseTag": "storage-v1.0.6",
+  "publishedAt": "2026-12-23T05:38:00+09:00"
 }
 ```
 
