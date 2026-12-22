@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.4",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.4/nuri-inventory-public-1.0.4.apk",
-  "sha256": "0328e25478e2311b9941e2fef7c51e6df984bec8755dcb93c2ddb8ef4921b0b9",
-  "notes": "A안 자동 업데이트: 공개 GitHub 릴리스 version.json 기본 주소 내장 — 앱을 열면 새 버전을 스스로 확인. 설정에서 주소를 비우면 기본, 다른 주소를 넣으면 그 주소로 확인.",
-  "releaseTag": "storage-v1.0.4",
-  "publishedAt": "2026-12-20T23:40:00+09:00"
+  "version": "1.0.5",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.5/nuri-inventory-public-1.0.5.apk",
+  "sha256": "64bf6744cd4ee2f47ba87e732f6d92422c1d50381971b4ec15ccabae589e29ee",
+  "notes": "해외직구·외화 가격 입력: 국내/해외직구 구분과 통화(달러·엔·위안·유로·파운드), 외화 금액·환율(기본 참고 환율·마지막 환율 기억)·원화 환산 자동 계산, 배송비·관부가세 선택 입력, 목록·상세·요약에 외화와 원화 환산가를 함께 표시하고 합계는 원화 환산 기준으로 계산해요. 검색·CSV 내보내기·백업·도우미 조회에도 반영했어요.",
+  "releaseTag": "storage-v1.0.5",
+  "publishedAt": "2026-12-23T04:35:00+09:00"
 }
