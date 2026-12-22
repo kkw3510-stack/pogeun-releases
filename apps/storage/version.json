@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.5",
-  "versionCode": 6,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.5/nuri-inventory-public-1.0.5.apk",
-  "sha256": "64bf6744cd4ee2f47ba87e732f6d92422c1d50381971b4ec15ccabae589e29ee",
-  "notes": "해외직구·외화 가격 입력: 국내/해외직구 구분과 통화(달러·엔·위안·유로·파운드), 외화 금액·환율(기본 참고 환율·마지막 환율 기억)·원화 환산 자동 계산, 배송비·관부가세 선택 입력, 목록·상세·요약에 외화와 원화 환산가를 함께 표시하고 합계는 원화 환산 기준으로 계산해요. 검색·CSV 내보내기·백업·도우미 조회에도 반영했어요.",
-  "releaseTag": "storage-v1.0.5",
-  "publishedAt": "2026-12-23T04:35:00+09:00"
+  "version": "1.0.6",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.6/nuri-inventory-public-1.0.6.apk",
+  "sha256": "9ba51aeb4b05c0f17dedb8af3fa2096b811c5d9a8901cc780947b324b16c24f8",
+  "notes": "목록·선택 화면의 반응형 배치를 다듬고 글꼴을 Pretendard로 바꿨어요. 작은 화면(320px)이나 글자를 크게 키워도 물건 카드·'내 물건 N개 | 목록·표 | 선택' 줄·스캔 방식 카드가 화면 밖으로 넘치거나 글자가 꺾이지 않아요. 위치별 표·요약표의 열도 긴 금액에서 넘치지 않게 정리했어요. Pretendard 글꼴을 앱 안에 넣어 인터넷 없이도 깔끔한 고딕체로 보여요.",
+  "releaseTag": "storage-v1.0.6",
+  "publishedAt": "2026-12-23T05:38:00+09:00"
 }
