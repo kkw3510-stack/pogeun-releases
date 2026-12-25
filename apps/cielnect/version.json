@@ -2,11 +2,11 @@
   "app": "cielnect",
   "name": "씨엘넥트",
   "packageId": "com.nuri.cielnect",
-  "version": "1.0.5",
-  "versionCode": 6,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.5/nuri-cielnect-1.0.5-release.apk",
-  "sha256": "d65a2108671ed584106879bbe0fc850415f1be0c9c324c8dd9833a2878849aa5",
-  "notes": "관리자 업무 상태·최근 오류 요약 추가",
-  "releaseTag": "cielnect-v1.0.5",
-  "publishedAt": "2026-12-20T15:29:00+09:00"
+  "version": "1.0.6",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.6/nuri-cielnect-1.0.6-release.apk",
+  "sha256": "4964aaf10f110f662cdf3818e74d9abca9ea72ded487782a213c159dbb5908ae",
+  "notes": "입력창 글꼴을 앱 서체 Pretendard로 통일했어요. 검색·로그인·주문·문의 등 모든 입력칸이 본문과 같은 글꼴로 보여요.",
+  "releaseTag": "cielnect-v1.0.6",
+  "publishedAt": "2026-12-26T08:55:00+09:00"
 }

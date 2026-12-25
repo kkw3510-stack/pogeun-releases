@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.6",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.6/nuri-inventory-public-1.0.6.apk",
-  "sha256": "9ba51aeb4b05c0f17dedb8af3fa2096b811c5d9a8901cc780947b324b16c24f8",
-  "notes": "목록·선택 화면의 반응형 배치를 다듬고 글꼴을 Pretendard로 바꿨어요. 작은 화면(320px)이나 글자를 크게 키워도 물건 카드·'내 물건 N개 | 목록·표 | 선택' 줄·스캔 방식 카드가 화면 밖으로 넘치거나 글자가 꺾이지 않아요. 위치별 표·요약표의 열도 긴 금액에서 넘치지 않게 정리했어요. Pretendard 글꼴을 앱 안에 넣어 인터넷 없이도 깔끔한 고딕체로 보여요.",
-  "releaseTag": "storage-v1.0.6",
-  "publishedAt": "2026-12-23T05:38:00+09:00"
+  "version": "1.0.7",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.7/nuri-inventory-public-1.0.7.apk",
+  "sha256": "5b4633007e3c2041f1a2236598319b87d5a0238619b2eef391ca2bbd7ca5e390",
+  "notes": "물건마다 시리얼 번호(선택)를 적어 두고, 상세 화면에서 [복사] 한 번으로 번호를 복사해 AS·보증 문의에 붙여넣을 수 있어요. 등록·수정 화면에도 시리얼 번호 입력칸과 복사 버튼이 있고, 검색·CSV 내보내기·백업 가져오기에서도 시리얼 번호를 쓸 수 있어요. 예전 물건은 그대로 열려요.",
+  "releaseTag": "storage-v1.0.7",
+  "publishedAt": "2026-12-26T08:55:00+09:00"
 }
