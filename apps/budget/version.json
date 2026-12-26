@@ -2,11 +2,11 @@
   "app": "budget",
   "name": "포근한 가계부",
   "packageId": "com.nuri.budget.public",
-  "version": "1.0.13",
-  "versionCode": 14,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.13/nuri-budget-public-1.0.13.apk",
-  "sha256": "c8e3a24b50c7c0e01e0ff8b5108db481b8399aee163aadc714c9eae184ae56b1",
-  "notes": "거래 검색·다중 필터·태그, 고정지출·구독 템플릿, 오프라인 영수증 OCR, 3단 저장소",
-  "releaseTag": "budget-v1.0.13",
-  "publishedAt": "2026-12-20T15:09:00+09:00"
+  "version": "1.0.14",
+  "versionCode": 15,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.14/nuri-budget-public-1.0.14.apk",
+  "sha256": "05714e5428a9c6dc8c02b3ffd82aa8867e7b9827a1d68377c897b6d08ea594aa",
+  "notes": "빠른 입력 홈 위젯, 홈 반복 거래 제안 카드, 붙여넣기 빠른 입력·가맹점 분류 규칙 학습, 월 시작일(1~28일), 예산 잔액 이월, 명세서 CSV 대조 마법사. 인터넷 권한 0개 그대로.",
+  "releaseTag": "budget-v1.0.14",
+  "publishedAt": "2026-12-26T11:45:00+09:00"
 }

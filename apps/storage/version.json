@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.7",
-  "versionCode": 8,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.7/nuri-inventory-public-1.0.7.apk",
-  "sha256": "5b4633007e3c2041f1a2236598319b87d5a0238619b2eef391ca2bbd7ca5e390",
-  "notes": "물건마다 시리얼 번호(선택)를 적어 두고, 상세 화면에서 [복사] 한 번으로 번호를 복사해 AS·보증 문의에 붙여넣을 수 있어요. 등록·수정 화면에도 시리얼 번호 입력칸과 복사 버튼이 있고, 검색·CSV 내보내기·백업 가져오기에서도 시리얼 번호를 쓸 수 있어요. 예전 물건은 그대로 열려요.",
-  "releaseTag": "storage-v1.0.7",
-  "publishedAt": "2026-12-26T08:55:00+09:00"
+  "version": "1.0.8",
+  "versionCode": 9,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.8/nuri-inventory-public-1.0.8.apk",
+  "sha256": "9655d9d18b7f87a1e0a1b2feb1d5e346ebc9bcc369ab464c40ddfb2353bb16b5",
+  "notes": "물건의 교체가·사진·시리얼·영수증을 모아 보험·재난 대비 자산 요약 PDF를 만들 수 있어요. 보증·점검 주기를 적어 두면 점검할 날이 가까워질 때 기기 안 로컬 알림으로 알려 주고, 설명서 PDF 저장·인쇄와 영수증 사진(5장)·영수증 메모도 넣었어요. 예전 물건은 그대로 열려요.",
+  "releaseTag": "storage-v1.0.8",
+  "publishedAt": "2026-12-26T11:45:00+09:00"
 }
