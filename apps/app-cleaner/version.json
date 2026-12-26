@@ -2,11 +2,11 @@
   "app": "app-cleaner",
   "name": "포근한 정리함",
   "packageId": "com.nuri.appcleaner",
-  "version": "1.1.2",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.2/pogeun-app-cleaner-1.1.2.apk",
-  "sha256": "9253e28cc539b6c35286358b2c3e6f9ba49dcc6e10449491da7cab1ed20aa740",
-  "notes": "배포판 화면 문구에서 개인 호칭 제거",
-  "releaseTag": "app-cleaner-v1.1.2",
-  "publishedAt": "2026-12-20T19:19:00+09:00"
+  "version": "1.1.3",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.3/pogeun-app-cleaner-1.1.3.apk",
+  "sha256": "24db68690b916c692e5dbe986da6de92055d0f1cab3234954b351df684a76ea7",
+  "notes": "이제 새 버전이 나오면 앱이 알려 드려요. 설정 › 앱 정보의 [업데이트 확인]으로 바로 확인하고, 앱을 열 때도 조용히 확인합니다. 새 버전이 있으면 [지금 업데이트]로 내려받기 페이지를 브라우저에서 열고, 내려받은 파일을 눌러 설치하면 정리 기록·규칙은 그대로 남아요.",
+  "releaseTag": "app-cleaner-v1.1.3",
+  "publishedAt": "2026-12-26T09:43:49+09:00"
 }

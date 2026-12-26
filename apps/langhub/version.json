@@ -2,11 +2,11 @@
   "app": "langhub",
   "name": "포근한 언어숲",
   "packageId": "com.nuri.pogeun.langhub",
-  "version": "1.0.2",
-  "versionCode": 3,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.2/pogeun-langhub-1.0.2.apk",
-  "sha256": "256e86d4efcc9933705e8e20a383c1191e74079f3cdb1aa76f0692ed15b9bca3",
-  "notes": "오프라인 복습 스케줄러(SRS)·나만의 단어장·TTS 발음 듣기",
-  "releaseTag": "langhub-v1.0.2",
-  "publishedAt": "2026-12-20T15:29:00+09:00"
+  "version": "1.0.3",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.3/pogeun-langhub-1.0.3.apk",
+  "sha256": "24cbfc4b766e2312b726cff3ab2b441f480daece8c3f0ac392e559ad33bc535b",
+  "notes": "새 버전을 알려 드리는 기능이 들어왔어요. 설정 맨 아래 [업데이트 확인]으로 바로 확인하고, 앱을 열 때도 조용히 확인합니다. 새 버전이 있으면 [지금 업데이트]로 내려받기 페이지를 브라우저에서 열고, 내려받은 파일을 눌러 설치하면 학습 기록은 그대로 남아요. 인터넷은 업데이트 확인에만 쓰고 기록은 기기 안에만 저장해요.",
+  "releaseTag": "langhub-v1.0.3",
+  "publishedAt": "2026-12-26T09:43:49+09:00"
 }

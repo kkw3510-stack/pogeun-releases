@@ -2,11 +2,11 @@
   "app": "cielnect",
   "name": "씨엘넥트",
   "packageId": "com.nuri.cielnect",
-  "version": "1.0.6",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.6/nuri-cielnect-1.0.6-release.apk",
-  "sha256": "4964aaf10f110f662cdf3818e74d9abca9ea72ded487782a213c159dbb5908ae",
-  "notes": "입력창 글꼴을 앱 서체 Pretendard로 통일했어요. 검색·로그인·주문·문의 등 모든 입력칸이 본문과 같은 글꼴로 보여요.",
-  "releaseTag": "cielnect-v1.0.6",
-  "publishedAt": "2026-12-26T08:55:00+09:00"
+  "version": "1.0.7",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.7/nuri-cielnect-1.0.7-release.apk",
+  "sha256": "f45e15dc7125e5b780ac1978dd812deafee0f043aef2a1bd2f801074837099b9",
+  "notes": "이제 새 버전이 나오면 앱이 알려 드려요. 설정 맨 아래 [업데이트 확인]으로 바로 확인하고, 앱을 열 때도 조용히 확인합니다. 새 버전이 있으면 [지금 업데이트]로 내려받기 페이지를 브라우저에서 열고, 내려받은 파일을 눌러 설치하면 기록은 그대로 남아요.",
+  "releaseTag": "cielnect-v1.0.7",
+  "publishedAt": "2026-12-26T09:43:49+09:00"
 }

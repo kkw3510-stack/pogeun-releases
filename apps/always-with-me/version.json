@@ -2,11 +2,11 @@
   "app": "always-with-me",
   "name": "언제나 내품에",
   "packageId": "com.nuri.alwayswithme",
-  "version": "1.1.1",
-  "versionCode": 111,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.1/pogeun-always-with-me-1.1.1.apk",
-  "sha256": "70a49fc9b2cd2821fc411e9ffac6a79c8ef5dee68910057b917d309408957eaa",
-  "notes": "기록 타임라인·다음 일정·오프라인 로컬 저장 폴백",
-  "releaseTag": "always-with-me-v1.1.1",
-  "publishedAt": "2026-12-20T15:29:00+09:00"
+  "version": "1.1.2",
+  "versionCode": 112,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.2/pogeun-always-with-me-1.1.2.apk",
+  "sha256": "474dea136ca6671354a477967f6c136addeb9cfc05e2d423a472a655519c058c",
+  "notes": "배포용에 새 버전 알림이 들어왔어요. 설정 › 앱 정보의 [업데이트 확인]으로 바로 확인하고, 앱을 열 때도 조용히 확인합니다. 새 버전이 있으면 [지금 업데이트]로 내려받기 페이지를 브라우저에서 열고, 내려받은 파일을 눌러 설치하면 기록은 그대로 남아요.",
+  "releaseTag": "always-with-me-v1.1.2",
+  "publishedAt": "2026-12-26T09:43:49+09:00"
 }
