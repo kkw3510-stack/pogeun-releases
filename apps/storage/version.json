@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.8",
-  "versionCode": 9,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.8/nuri-inventory-public-1.0.8.apk",
-  "sha256": "9655d9d18b7f87a1e0a1b2feb1d5e346ebc9bcc369ab464c40ddfb2353bb16b5",
-  "notes": "변경사항\n• 추가: 물건별 교체가·영수증·시리얼 모아 A4 자산 요약 PDF 저장·인쇄\n• 추가: 점검 주기·마지막 점검일 기기 알림\n• 추가: 설명서 PDF 저장·인쇄\n• 추가: 영수증 사진(5장)·영수증 메모",
-  "releaseTag": "storage-v1.0.8",
-  "publishedAt": "2026-12-26T11:45:00+09:00"
+  "version": "1.0.9",
+  "versionCode": 10,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.9/nuri-inventory-public-1.0.9.apk",
+  "sha256": "a579d27fda13409880601cfe09829cede13dcde8b23f17d1550e8b185c14fd80",
+  "notes": "변경사항\n• 추가: 물건별 '최소 수량 관리' 체크(ON/OFF)\n• 변경: 체크 해제한 물건은 한도 수량·부족 알림에서 제외",
+  "releaseTag": "storage-v1.0.9",
+  "publishedAt": "2026-12-27T09:48:00+09:00"
 }
