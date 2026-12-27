@@ -2,11 +2,11 @@
   "app": "always-with-me",
   "name": "언제나 내품에",
   "packageId": "com.nuri.alwayswithme",
-  "version": "1.1.4",
-  "versionCode": 114,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.4/pogeun-always-with-me-1.1.4.apk",
-  "sha256": "c613a7e5757a50ff399b0e199a8e8b844b2981b028264db282321b82818c66e0",
-  "notes": "변경사항\n• 변경: 쓰지 않는 권한 4개를 정리했어요 (설치·와이파이 변경·네트워크 상태·백그라운드 위치) — 권한 21개 → 17개, 남은 권한은 모두 실제로 쓰는 것만\n• 유지: 기능과 화면은 1.1.3과 같아요 (안전 구역 5곳·알림 지연 0~600초·오늘의 위치 요약·30일 기록 정리·배터리 20% 알림)\n• 유지: 서버 없이 단독 동작, 인터넷은 업데이트 확인에만 사용",
-  "releaseTag": "always-with-me-v1.1.4",
-  "publishedAt": "2026-12-27T10:44:46+09:00"
+  "version": "1.1.5",
+  "versionCode": 115,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.5/pogeun-always-with-me-1.1.5.apk",
+  "sha256": "bc318cd279d3ce6f45f4366aefd091a625352050c062b8c3b4793f08f3226fa1",
+  "notes": "변경사항\n• 변경: Android 16(targetSdk 36) 대응 — 상태바·내비게이션 바·키보드와 겹치지 않게 화면 여백을 적용했어요\n• 유지: 안전 구역 5곳 · 알림 지연 0~600초 · 오늘의 위치 요약 · 30일 기록 정리 · 배터리 20% 알림\n• 유지: 서버 없이 단독 동작, 인터넷은 업데이트 확인에만 사용",
+  "releaseTag": "always-with-me-v1.1.5",
+  "publishedAt": "2026-12-27T12:55:49+09:00"
 }
