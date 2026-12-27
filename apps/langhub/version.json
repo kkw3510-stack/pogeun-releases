@@ -2,11 +2,11 @@
   "app": "langhub",
   "name": "포근한 언어숲",
   "packageId": "com.nuri.pogeun.langhub",
-  "version": "1.0.3",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.3/pogeun-langhub-1.0.3.apk",
-  "sha256": "24cbfc4b766e2312b726cff3ab2b441f480daece8c3f0ac392e559ad33bc535b",
-  "notes": "새 버전을 알려 드리는 기능이 들어왔어요. 설정 맨 아래 [업데이트 확인]으로 바로 확인하고, 앱을 열 때도 조용히 확인합니다. 새 버전이 있으면 [지금 업데이트]로 내려받기 페이지를 브라우저에서 열고, 내려받은 파일을 눌러 설치하면 학습 기록은 그대로 남아요. 인터넷은 업데이트 확인에만 쓰고 기록은 기기 안에만 저장해요.",
-  "releaseTag": "langhub-v1.0.3",
-  "publishedAt": "2026-12-26T09:43:49+09:00"
+  "version": "1.0.4",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.4/pogeun-langhub-1.0.4.apk",
+  "sha256": "0ef28462659b024bc8b9ce2fcec50167087cf3c3c4036eab1a741be41c680b54",
+  "notes": "복습 알림(로컬 예약)과 주간 리포트·연속 학습, 단어장 CSV/TSV 내보내기·가져오기가 들어왔어요. 설정 › 복습 알림에서 시간을 고르면 매일 그 시간에 기기 안 알림으로 복습을 알려 주고, 홈의 이번 주 리포트에서 연속 N일·공부한 날·학습 분·복습 정답률을 볼 수 있어요. 단어장은 CSV·TSV(Anki)로 내보내고 다시 가져올 수 있어요. 알림 권한만 새로 쓰고 네트워크는 그대로 업데이트 확인에만 써요.",
+  "releaseTag": "langhub-v1.0.4",
+  "publishedAt": "2026-12-27T09:04:54+09:00"
 }
