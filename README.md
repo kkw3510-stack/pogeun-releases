@@ -37,3 +37,22 @@
 
 - 앱 업데이트 확인 주소(기본값): `https://raw.githubusercontent.com/kkw3510-stack/pogeun-releases/main/apps/<앱>/version.json`
 - APK 파일은 GitHub **Releases**(태그 `<앱>-v<버전>`)에 첨부합니다.
+
+## 업데이트 안내(`notes`) 작성 규칙 (2026-12-28 재발 방지)
+
+앱의 업데이트 팝업은 `notes` 를 있는 그대로 보여 줍니다. 한 줄로 붙이면 다시 가로로 나오므로 아래 형식을 지킵니다. 어기면 CI 게이트(`scripts/ci_apk_gate.py`)와 검사기(`scripts/check_update_notes.py`)가 FAIL 을 냅니다.
+
+- 첫 줄은 정확히 `변경사항`
+- 둘째 줄부터 한 줄에 항목 하나: `• 추가: ...` / `• 개선: ...` / `• 수정: ...` / `• 변경: ...` / `• 유지: ...`
+- JSON 문자열 안에는 실제 줄바꿈을 `\n` 이스케이프로 저장합니다: `"notes": "변경사항\n• 추가: ..."`
+- `"변경사항 • 추가: ..."` 처럼 ` • ` 로 항목을 한 줄에 이어 붙이지 않습니다.
+- 2000자 이하(앱이 2000자에서 자릅니다).
+- 나스 `docker-compose.yml` 의 `environment` 에 넣을 때는 이중따옴표 안에 실제 줄바꿈을 적지 말고 `\n` 이스케이프로 적습니다 — YAML 이 이중따옴표 안의 실제 줄바꿈을 공백으로 접습니다. `scripts/nas_notes_patch.py` 를 쓰면 안전합니다.
+
+```json
+{
+  "notes": "변경사항\n• 추가: 새 기능 한 줄\n• 개선: 달라진 점 한 줄\n• 수정: 고친 문제 한 줄"
+}
+```
+
+검사 예: `python3 scripts/check_update_notes.py --releases-dir work/top5_20261226/pogeun-releases/apps`
