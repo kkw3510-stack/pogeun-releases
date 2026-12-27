@@ -2,11 +2,11 @@
   "app": "langhub",
   "name": "포근한 언어숲",
   "packageId": "com.nuri.pogeun.langhub",
-  "version": "1.0.4",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.4/pogeun-langhub-1.0.4.apk",
-  "sha256": "0ef28462659b024bc8b9ce2fcec50167087cf3c3c4036eab1a741be41c680b54",
-  "notes": "변경사항\n• 추가: 복습 알림 — 설정 › 복습 알림에서 시간을 고르면 매일 그 시간에 기기 안 알림으로 복습을 알려 줘요\n• 추가: 주간 리포트 — 연속 N일·공부한 날·학습 분·복습 정답률\n• 추가: 단어장 CSV·TSV(Anki) 내보내기·가져오기\n• 변경: 알림 권한만 새로 사용 (네트워크는 업데이트 확인에만 사용)",
-  "releaseTag": "langhub-v1.0.4",
-  "publishedAt": "2026-12-27T09:04:54+09:00"
+  "version": "1.0.5",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.5/pogeun-langhub-1.0.5.apk",
+  "sha256": "7dd78bea267d43001e68e6fbbff9fce713ee2b039492f65b9dc76c717188aa5e",
+  "notes": "변경사항\n• 변경: 복습 간격을 FSRS 방식으로 개선했어요 (기억이 오래 갈수록 간격이 더 길어지고, 잊으면 10분 뒤 다시)\n• 추가: 홈에 기억률 카드와 최근 7일 기억률 그래프\n• 추가: 리딩메모에서 내보낸 TSV(언어숲·Anki)를 그대로 가져오기 — 언어·예문까지 저장, 중복 건너뜀",
+  "releaseTag": "langhub-v1.0.5",
+  "publishedAt": "2026-12-27T13:12:21+09:00"
 }
