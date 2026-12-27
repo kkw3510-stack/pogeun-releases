@@ -55,4 +55,4 @@
 }
 ```
 
-검사 예: `python3 scripts/check_update_notes.py --releases-dir work/top5_20261226/pogeun-releases/apps`
+검사 예(저장소 루트에서): `python3 scripts/check_update_notes.py --releases-dir apps`
