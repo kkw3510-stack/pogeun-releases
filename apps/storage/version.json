@@ -6,7 +6,7 @@
   "versionCode": 9,
   "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.8/nuri-inventory-public-1.0.8.apk",
   "sha256": "9655d9d18b7f87a1e0a1b2feb1d5e346ebc9bcc369ab464c40ddfb2353bb16b5",
-  "notes": "물건의 교체가·사진·시리얼·영수증을 모아 보험·재난 대비 자산 요약 PDF를 만들 수 있어요. 보증·점검 주기를 적어 두면 점검할 날이 가까워질 때 기기 안 로컬 알림으로 알려 주고, 설명서 PDF 저장·인쇄와 영수증 사진(5장)·영수증 메모도 넣었어요. 예전 물건은 그대로 열려요.",
+  "notes": "변경사항\n• 추가: 물건별 교체가·영수증·시리얼 모아 A4 자산 요약 PDF 저장·인쇄\n• 추가: 점검 주기·마지막 점검일 기기 알림\n• 추가: 설명서 PDF 저장·인쇄\n• 추가: 영수증 사진(5장)·영수증 메모",
   "releaseTag": "storage-v1.0.8",
   "publishedAt": "2026-12-26T11:45:00+09:00"
 }

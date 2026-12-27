@@ -6,7 +6,7 @@
   "versionCode": 15,
   "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.14/nuri-budget-public-1.0.14.apk",
   "sha256": "05714e5428a9c6dc8c02b3ffd82aa8867e7b9827a1d68377c897b6d08ea594aa",
-  "notes": "빠른 입력 홈 위젯, 홈 반복 거래 제안 카드, 붙여넣기 빠른 입력·가맹점 분류 규칙 학습, 월 시작일(1~28일), 예산 잔액 이월, 명세서 CSV 대조 마법사. 인터넷 권한 0개 그대로.",
+  "notes": "변경사항\n• 추가: 빠른 입력 홈 위젯(금액 칩·최근 분류)\n• 추가: 홈 반복 거래 제안 카드\n• 추가: 붙여넣기 빠른 입력·가맹점 분류 규칙 학습\n• 추가: 설정 월 시작일(1~28일)·예산 잔액 이월\n• 추가: 명세서 CSV 대조 마법사\n• 유지: 인터넷 권한 0개",
   "releaseTag": "budget-v1.0.14",
   "publishedAt": "2026-12-26T11:45:00+09:00"
 }

@@ -6,7 +6,7 @@
   "versionCode": 6,
   "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.4/pogeun-app-cleaner-1.1.4.apk",
   "sha256": "c522382cd2f857991549f39c91d97b3f48d8b60e82f9d7bd5cce82fae6ea0b10",
-  "notes": "한 장씩 넘기며 정리하는 스와이프 정리(보관함 제안·나중에·넘기기, 이어서 하기)가 들어왔어요. 앱 상세에서는 지우면 함께 지워지는 캐시·데이터 양을 보여 주고, 설정에서 이 앱 일시중지·보관을 여는 버튼도 넣었어요. 새 권한은 없어요.",
+  "notes": "변경사항\n• 추가: 한 장씩 넘기며 정리하는 스와이프 정리 (보관함 제안·나중에·넘기기, 이어서 하기)\n• 추가: 앱 상세에서 지우면 함께 지워지는 캐시·데이터 양 표시\n• 추가: 설정에서 이 앱 일시중지·보관 바로가기\n• 유지: 새 권한 없음",
   "releaseTag": "app-cleaner-v1.1.4",
   "publishedAt": "2026-12-27T09:04:54+09:00"
 }
