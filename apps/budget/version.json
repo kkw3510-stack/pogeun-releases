@@ -2,11 +2,11 @@
   "app": "budget",
   "name": "포근한 가계부",
   "packageId": "com.nuri.budget.public",
-  "version": "1.0.14",
-  "versionCode": 15,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.14/nuri-budget-public-1.0.14.apk",
-  "sha256": "05714e5428a9c6dc8c02b3ffd82aa8867e7b9827a1d68377c897b6d08ea594aa",
-  "notes": "변경사항\n• 추가: 빠른 입력 홈 위젯(금액 칩·최근 분류)\n• 추가: 홈 반복 거래 제안 카드\n• 추가: 붙여넣기 빠른 입력·가맹점 분류 규칙 학습\n• 추가: 설정 월 시작일(1~28일)·예산 잔액 이월\n• 추가: 명세서 CSV 대조 마법사\n• 유지: 인터넷 권한 0개",
-  "releaseTag": "budget-v1.0.14",
-  "publishedAt": "2026-12-26T11:45:00+09:00"
+  "version": "1.0.15",
+  "versionCode": 16,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.15/nuri-budget-public-1.0.15.apk",
+  "sha256": "39992e2a9a25e4a4da23af8cd6d67a9902770171b7f6f5e9c549bac3876e37a6",
+  "notes": "변경사항\n• 변경: 10~10.5sp 작은 글자 3곳을 11sp로 올렸어요 (팁 화살표·카드 페이지 표시)\n• 변경: 빈 문자열 4sp 자리표시를 일반 여백으로 바꿨어요\n• 유지: 기능·화면·권한은 1.0.14와 같아요 — 인터넷 권한 0개, 완전 오프라인",
+  "releaseTag": "budget-v1.0.15",
+  "publishedAt": "2026-12-27T11:58:51+09:00"
 }
