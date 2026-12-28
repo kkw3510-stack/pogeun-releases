@@ -2,11 +2,11 @@
   "app": "always-with-me",
   "name": "언제나 내품에",
   "packageId": "com.nuri.alwayswithme",
-  "version": "1.1.5",
-  "versionCode": 115,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.5/pogeun-always-with-me-1.1.5.apk",
-  "sha256": "bc318cd279d3ce6f45f4366aefd091a625352050c062b8c3b4793f08f3226fa1",
-  "notes": "변경사항\n• 변경: Android 16(targetSdk 36) 대응 — 상태바·내비게이션 바·키보드와 겹치지 않게 화면 여백을 적용했어요\n• 유지: 안전 구역 5곳 · 알림 지연 0~600초 · 오늘의 위치 요약 · 30일 기록 정리 · 배터리 20% 알림\n• 유지: 서버 없이 단독 동작, 인터넷은 업데이트 확인에만 사용",
-  "releaseTag": "always-with-me-v1.1.5",
-  "publishedAt": "2026-12-27T12:55:49+09:00"
+  "version": "1.1.6",
+  "versionCode": 116,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.6/pogeun-always-with-me-1.1.6.apk",
+  "sha256": "d5ccdf31706be5243a3cc34ef6fbdeed644bd52c70abcb4079062eb45b97f6ba",
+  "notes": "변경사항\n• 추가: 새 버전 알림을 AI 캐릭터 플로팅 말풍선으로 바꿨어요 — [나중에] / [업데이트]\n• 개선: 변경사항을 항목별 줄바꿈 그대로 보여 줘요\n• 유지: 안전 구역·알림 지연·기록 정리 기능은 1.1.5와 같아요",
+  "releaseTag": "always-with-me-v1.1.6",
+  "publishedAt": "2026-12-28T11:16:55+09:00"
 }

@@ -2,11 +2,11 @@
   "app": "langhub",
   "name": "포근한 언어숲",
   "packageId": "com.nuri.pogeun.langhub",
-  "version": "1.0.5",
-  "versionCode": 6,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.5/pogeun-langhub-1.0.5.apk",
-  "sha256": "7dd78bea267d43001e68e6fbbff9fce713ee2b039492f65b9dc76c717188aa5e",
-  "notes": "변경사항\n• 변경: 복습 간격을 FSRS 방식으로 개선했어요 (기억이 오래 갈수록 간격이 더 길어지고, 잊으면 10분 뒤 다시)\n• 추가: 홈에 기억률 카드와 최근 7일 기억률 그래프\n• 추가: 리딩메모에서 내보낸 TSV(언어숲·Anki)를 그대로 가져오기 — 언어·예문까지 저장, 중복 건너뜀",
-  "releaseTag": "langhub-v1.0.5",
-  "publishedAt": "2026-12-27T13:12:21+09:00"
+  "version": "1.0.6",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.6/pogeun-langhub-1.0.6.apk",
+  "sha256": "dcbc30fce939b871d29634f760b2dbcf263b7d5802d102a541bb73f507088303",
+  "notes": "변경사항\n• 추가: 새 버전 알림을 AI 캐릭터 플로팅 말풍선으로 바꿨어요 — [나중에] / [업데이트]\n• 개선: 변경사항을 항목별 줄바꿈 그대로 보여 줘요\n• 유지: 복습(FSRS)·기억률 그래프·TSV 가져오기 기능은 1.0.5와 같아요",
+  "releaseTag": "langhub-v1.0.6",
+  "publishedAt": "2026-12-28T11:17:06+09:00"
 }

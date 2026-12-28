@@ -2,11 +2,11 @@
   "app": "budget",
   "name": "포근한 가계부",
   "packageId": "com.nuri.budget.public",
-  "version": "1.0.15",
-  "versionCode": 16,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.15/nuri-budget-public-1.0.15.apk",
-  "sha256": "39992e2a9a25e4a4da23af8cd6d67a9902770171b7f6f5e9c549bac3876e37a6",
-  "notes": "변경사항\n• 변경: 10~10.5sp 작은 글자 3곳을 11sp로 올렸어요 (팁 화살표·카드 페이지 표시)\n• 변경: 빈 문자열 4sp 자리표시를 일반 여백으로 바꿨어요\n• 유지: 기능·화면·권한은 1.0.14와 같아요 — 인터넷 권한 0개, 완전 오프라인",
-  "releaseTag": "budget-v1.0.15",
-  "publishedAt": "2026-12-27T11:58:51+09:00"
+  "version": "1.0.16",
+  "versionCode": 17,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.16/nuri-budget-public-1.0.16.apk",
+  "sha256": "3aabfcaf276de369573608d9a820c0d212ede1249ad97b33a802547db528691b",
+  "notes": "변경사항\n• 추가: 업데이트 안내를 AI 캐릭터 플로팅 말풍선으로 바꿨어요 (전 앱 공통 고정 스타일)\n• 유지: 기능·화면·권한은 1.0.15와 같아요 — 인터넷 권한 0개, 완전 오프라인",
+  "releaseTag": "budget-v1.0.16",
+  "publishedAt": "2026-12-28T11:17:34+09:00"
 }

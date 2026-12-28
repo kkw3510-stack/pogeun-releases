@@ -2,11 +2,11 @@
   "app": "cielnect",
   "name": "씨엘넥트",
   "packageId": "com.nuri.cielnect",
-  "version": "1.0.9",
-  "versionCode": 10,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.9/nuri-cielnect-1.0.9-release.apk",
-  "sha256": "9acaf028cc84d7c4ebb5a3c2928b73343e59934a6d8ff0562ad3bb2737bc7ac3",
-  "notes": "변경사항\n• 추가: 청약철회·환불 기준 요약 카드 (30분 내 취소 / 수령 후 7일 / 하자 3개월·인지 30일 / 환급 3영업일)\n• 추가: '추가 청구 0원' 약속 배지 (상품가 + 국제배송비 + 관부가세 포함 시 = 결제액)\n• 추가: 수수료·검수·합배송 안내 표\n• 추가: 검수 사진 옵션 (기본 검수 / 사진 3장 / 영상 검수) · 직접 고르는 포장·검수",
-  "releaseTag": "cielnect-v1.0.9",
-  "publishedAt": "2026-12-27T12:39:35+09:00"
+  "version": "1.0.10",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.10/nuri-cielnect-1.0.10-release.apk",
+  "sha256": "adcda7c9a58d9e657f3c82291011643f4850e19fd6ba4fe846032d40995ccbbc",
+  "notes": "변경사항\n• 추가: 새 버전 알림을 AI 캐릭터(루아) 플로팅 말풍선으로 바꿨어요 — [나중에] / [업데이트]\n• 개선: 변경사항을 항목별 줄바꿈 그대로 보여 줘요\n• 유지: 해외직구·관부가세·환불 기준 기능은 1.0.9와 같아요",
+  "releaseTag": "cielnect-v1.0.10",
+  "publishedAt": "2026-12-28T11:16:33+09:00"
 }

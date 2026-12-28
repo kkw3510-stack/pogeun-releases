@@ -2,11 +2,11 @@
   "app": "app-cleaner",
   "name": "포근한 정리함",
   "packageId": "com.nuri.appcleaner",
-  "version": "1.1.5",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.5/pogeun-app-cleaner-1.1.5.apk",
-  "sha256": "c6071e7e0a9ebff2764800176155da8d264d3014c1c9962d9456a4cbe801f3fd",
-  "notes": "변경사항\n• 변경: 9.2~10.8sp 작은 글자 94곳을 모두 11sp 이상으로 키웠어요 (라벨·캡션·칩·요약 문구)\n• 유지: 기능과 화면 구성은 1.1.4와 같아요 (한 장씩 스와이프 정리·남은 데이터·캐시 안내·설정 딥링크)",
-  "releaseTag": "app-cleaner-v1.1.5",
-  "publishedAt": "2026-12-27T11:47:19+09:00"
+  "version": "1.1.6",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.6/pogeun-app-cleaner-1.1.6.apk",
+  "sha256": "9f45960157a4886c37219a5a3940204a7b69aa01f0ecadca5ac0fbd57310df38",
+  "notes": "변경사항\n• 추가: 새 버전 알림을 AI 캐릭터 플로팅 말풍선으로 바꿨어요 — [나중에] / [업데이트]\n• 개선: 변경사항을 항목별 줄바꿈 그대로 보여 줘요\n• 유지: 한 장씩 스와이프 정리·폴더 용량 기능은 1.1.5와 같아요",
+  "releaseTag": "app-cleaner-v1.1.6",
+  "publishedAt": "2026-12-28T11:16:43+09:00"
 }

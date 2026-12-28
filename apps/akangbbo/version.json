@@ -2,11 +2,11 @@
   "app": "akangbbo",
   "name": "아캉뽀",
   "packageId": "com.nuri.akangbbo",
-  "version": "1.0.11",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.11/nuri-akangbbo-1.0.11.apk",
-  "sha256": "db0632d24d53ac7030520da2c59f1be1e78db6be2f10fb526ef4afd10a38aad0",
-  "notes": "변경사항\n• 추가: Pretendard 글꼴(Regular·Medium·Bold)을 앱에 내장했어요 — 기기마다 글자가 달라 보이지 않아요\n• 변경: 8~10sp 작은 글자 331곳을 모두 11sp 이상으로 키웠어요 (라벨·배지·캡션·하단 탭)\n• 유지: 기능과 화면 구성은 1.0.10과 같아요 (비밀배송·비밀 모드·사이즈 퀴즈·정기배송·법정 표시)",
-  "releaseTag": "akangbbo-v1.0.11",
-  "publishedAt": "2026-12-27T11:39:36+09:00"
+  "version": "1.0.12",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.12/nuri-akangbbo-1.0.12.apk",
+  "sha256": "d09349bc2e0f3fd65cd21a133228f4b5fa1e1fac9c0d5b52de6e11dd1845fc56",
+  "notes": "변경사항\n• 추가: 새 버전 알림을 AI 캐릭터(루미) 플로팅 말풍선으로 바꿨어요 — [나중에] / [업데이트]\n• 개선: 변경사항을 항목별 줄바꿈 그대로 보여 줘요\n• 유지: 쇼핑·어린이집·루미 대화 기능은 1.0.11과 같아요",
+  "releaseTag": "akangbbo-v1.0.12",
+  "publishedAt": "2026-12-28T11:16:23+09:00"
 }
