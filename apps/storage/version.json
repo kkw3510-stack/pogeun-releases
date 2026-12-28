@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.14",
-  "versionCode": 15,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.14/nuri-inventory-public-1.0.14.apk",
-  "sha256": "be53b5454fbe88334ec9e2554fa0851576cd2065f56af26f8cc0dfc9d6349dbf",
-  "notes": "변경사항\n• 추가: 3D 방을 여러 개로 나누고 방 탭으로 바로 전환해요\n• 추가: 방 모양 편집에서 직사각형·긴 복도형·ㄱ자형, 방 크기, 문·창문, 책상·냉장고·싱크대 같은 가구를 직접 놓아요\n• 추가: 문에 다른 방을 연결해 두면 3D·도면에서 문을 눌러 그 방으로 바로 이동해요\n• 추가: 방 사진·JSON 초안은 지금 구조를 덮어쓰지 않고 비교해 고른 항목만 다듬어요\n• 추가: 화면에 떠 있는 나나 버튼으로 부족·보증 D-30·대여 반납·선반 밖 물건을 한 줄로 듣고 바로 이동해요\n• 수정: 상단 헤더가 상태바 아래에서 잘리지 않게 안전 여백을 넣었어요",
-  "releaseTag": "storage-v1.0.14",
-  "publishedAt": "2026-12-28T15:05:00+09:00"
+  "version": "1.0.15",
+  "versionCode": 16,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.15/nuri-inventory-public-1.0.15.apk",
+  "sha256": "7b6d2b3d718dcf2c517826d987263a921b206aae53c9bb7c548dc6998e7620cf",
+  "notes": "변경사항\n• 추가: 3D 방 옆에 도트 방을 더해 실제 방을 포켓몬 골드 감성 도트 맵으로 걸어 다녀요\n• 추가: 4방향으로 걷는 미니 나나 — 탭한 곳까지 길찾기, PC WASD·방향키, 모바일 십자키와 A 버튼\n• 추가: 집 지도에서 방 문·표지판을 눌러 들어가고 연결된 문으로 레트로 페이드 이동해요\n• 추가: 하단 RPG 대화창이 선반의 물건·부족 품목을 알려 주고 [물건 보기]로 바로 열어요\n• 추가: 아바타 꾸미기에서 머리·색·머리핀·의상·소품·이름을 바꿔요(기본 보라머리 메이드 나나)\n• 추가: 홈 검색·물건 상세의 ‘도트 방에서 찾기’로 그 물건이 있는 선반 앞까지 자동으로 이동해요\n• 수정: ‘방 사진으로 구조 다듬기’ 아이콘 중복을 없애고 나나 버튼이 [전체 미배치]와 겹치지 않게 아래로 내렸어요",
+  "releaseTag": "storage-v1.0.15",
+  "publishedAt": "2026-12-28T18:00:00+09:00"
 }
