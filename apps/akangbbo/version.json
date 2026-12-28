@@ -2,11 +2,11 @@
   "app": "akangbbo",
   "name": "아캉뽀",
   "packageId": "com.nuri.akangbbo",
-  "version": "1.0.12",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.12/nuri-akangbbo-1.0.12.apk",
-  "sha256": "d09349bc2e0f3fd65cd21a133228f4b5fa1e1fac9c0d5b52de6e11dd1845fc56",
-  "notes": "변경사항\n• 추가: 새 버전 알림을 AI 캐릭터(루미) 플로팅 말풍선으로 바꿨어요 — [나중에] / [업데이트]\n• 개선: 변경사항을 항목별 줄바꿈 그대로 보여 줘요\n• 유지: 쇼핑·어린이집·루미 대화 기능은 1.0.11과 같아요",
-  "releaseTag": "akangbbo-v1.0.12",
-  "publishedAt": "2026-12-28T11:16:23+09:00"
+  "version": "1.0.13",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.13/nuri-akangbbo-1.0.13.apk",
+  "sha256": "c9d0b09e5f4f88daebcc9b308bbff0eb2e8b51d5c5e04e783659e76560f0fef2",
+  "notes": "변경사항\n• 추가: 🎤 루미 버튼·루미 시트에서 말로 묻고 답을 들려줘요 — 기기 음성 인식·기기 TTS · 입모양 2프레임 립싱크\n• 추가: ⌨️ 글로 묻기 · 🔊 다시 듣기 / 소리 켜기 · ⚙ 내 음성 서버 주소(선택)\n• 유지: 쇼핑·어린이집·라운지·루미 대화 기능은 1.0.12와 같아요",
+  "releaseTag": "akangbbo-v1.0.13",
+  "publishedAt": "2026-12-28T18:49:01+09:00"
 }

@@ -2,11 +2,11 @@
   "app": "budget",
   "name": "포근한 가계부",
   "packageId": "com.nuri.budget.public",
-  "version": "1.0.16",
-  "versionCode": 17,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.16/nuri-budget-public-1.0.16.apk",
-  "sha256": "3aabfcaf276de369573608d9a820c0d212ede1249ad97b33a802547db528691b",
-  "notes": "변경사항\n• 추가: 업데이트 안내를 AI 캐릭터 플로팅 말풍선으로 바꿨어요 (전 앱 공통 고정 스타일)\n• 유지: 기능·화면·권한은 1.0.15와 같아요 — 인터넷 권한 0개, 완전 오프라인",
-  "releaseTag": "budget-v1.0.16",
-  "publishedAt": "2026-12-28T11:17:34+09:00"
+  "version": "1.0.17",
+  "versionCode": 18,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.17/nuri-budget-public-1.0.17.apk",
+  "sha256": "fc159dbe6d0b37c9927c021707af548e97a3fedc240927e1e39a9c64368e45b0",
+  "notes": "변경사항\n• 추가: 🎤 모카 버튼으로 말로 묻고 기기 TTS로 답을 들려줘요 — 기기 음성 인식 · 입모양 2프레임 립싱크\n• 추가: ⌨️ 글로 묻기 · 오늘 지출·이번 달·한도·목표·대출을 이 기기 장부로 답해요\n• 유지: 인터넷 권한 0개(완전 오프라인)·가계부 기능은 1.0.16과 같아요",
+  "releaseTag": "budget-v1.0.17",
+  "publishedAt": "2026-12-28T18:49:01+09:00"
 }

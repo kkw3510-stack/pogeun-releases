@@ -2,11 +2,11 @@
   "app": "app-cleaner",
   "name": "포근한 정리함",
   "packageId": "com.nuri.appcleaner",
-  "version": "1.1.6",
-  "versionCode": 8,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.6/pogeun-app-cleaner-1.1.6.apk",
-  "sha256": "9f45960157a4886c37219a5a3940204a7b69aa01f0ecadca5ac0fbd57310df38",
-  "notes": "변경사항\n• 추가: 새 버전 알림을 AI 캐릭터 플로팅 말풍선으로 바꿨어요 — [나중에] / [업데이트]\n• 개선: 변경사항을 항목별 줄바꿈 그대로 보여 줘요\n• 유지: 한 장씩 스와이프 정리·폴더 용량 기능은 1.1.5와 같아요",
-  "releaseTag": "app-cleaner-v1.1.6",
-  "publishedAt": "2026-12-28T11:16:43+09:00"
+  "version": "1.1.7",
+  "versionCode": 9,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.7/pogeun-app-cleaner-1.1.7.apk",
+  "sha256": "e79dae0fc666c2469dd50566781b2a3f671ca57f5342d9451860155f016c8c14",
+  "notes": "변경사항\n• 추가: 🎤 정리함 요정 버튼으로 말로 묻고 답을 들려줘요 — 기기 음성 인식·기기 TTS · 입모양 2프레임 립싱크\n• 추가: ⌨️ 글로 묻기 · 정리현황 로컬 답변(AiRules) · ⚙ 내 음성 서버 주소(선택)\n• 유지: 한 장씩 스와이프 정리·폴더 용량 기능은 1.1.6과 같아요",
+  "releaseTag": "app-cleaner-v1.1.7",
+  "publishedAt": "2026-12-28T18:49:01+09:00"
 }

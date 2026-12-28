@@ -2,11 +2,11 @@
   "app": "langhub",
   "name": "포근한 언어숲",
   "packageId": "com.nuri.pogeun.langhub",
-  "version": "1.0.6",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.6/pogeun-langhub-1.0.6.apk",
-  "sha256": "dcbc30fce939b871d29634f760b2dbcf263b7d5802d102a541bb73f507088303",
-  "notes": "변경사항\n• 추가: 새 버전 알림을 AI 캐릭터 플로팅 말풍선으로 바꿨어요 — [나중에] / [업데이트]\n• 개선: 변경사항을 항목별 줄바꿈 그대로 보여 줘요\n• 유지: 복습(FSRS)·기억률 그래프·TSV 가져오기 기능은 1.0.5와 같아요",
-  "releaseTag": "langhub-v1.0.6",
-  "publishedAt": "2026-12-28T11:17:06+09:00"
+  "version": "1.0.7",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.7/pogeun-langhub-1.0.7.apk",
+  "sha256": "4515c118c2dceb526bf4bb7c82269111dc6a5472947db9fcccf800a4f6f8bc12",
+  "notes": "변경사항\n• 추가: 🎤 아바타 버튼으로 말로 묻고 답을 들려줘요 — 기기 음성 인식·기기 TTS · 입모양 2프레임 립싱크\n• 추가: ⌨️ 글로 묻기 · 오늘 복습 단어 수·단어장 수·연속 학습을 로컬 답변으로 알려줘요\n• 유지: FSRS 복습·기억률 그래프·TSV 가져오기 기능은 1.0.6과 같아요",
+  "releaseTag": "langhub-v1.0.7",
+  "publishedAt": "2026-12-28T18:49:01+09:00"
 }

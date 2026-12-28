@@ -2,11 +2,11 @@
   "app": "always-with-me",
   "name": "언제나 내품에",
   "packageId": "com.nuri.alwayswithme",
-  "version": "1.1.6",
-  "versionCode": 116,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.6/pogeun-always-with-me-1.1.6.apk",
-  "sha256": "d5ccdf31706be5243a3cc34ef6fbdeed644bd52c70abcb4079062eb45b97f6ba",
-  "notes": "변경사항\n• 추가: 새 버전 알림을 AI 캐릭터 플로팅 말풍선으로 바꿨어요 — [나중에] / [업데이트]\n• 개선: 변경사항을 항목별 줄바꿈 그대로 보여 줘요\n• 유지: 안전 구역·알림 지연·기록 정리 기능은 1.1.5와 같아요",
-  "releaseTag": "always-with-me-v1.1.6",
-  "publishedAt": "2026-12-28T11:16:55+09:00"
+  "version": "1.1.7",
+  "versionCode": 117,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.7/pogeun-always-with-me-1.1.7.apk",
+  "sha256": "5bbc6ea96a16a4be5fb9293347c7f836c88bf81161adb32e166713f72701d6fd",
+  "notes": "변경사항\n• 추가: 🎤 내품에 캐릭터 버튼으로 말로 묻고 답을 들려줘요 — 기기 음성 인식·기기 TTS · 입모양 2프레임 립싱크\n• 추가: ⌨️ 글로 묻기 · 이 기기 로컬 답변 · ⚙ 내 음성 서버 주소(선택)\n• 유지: 안전 구역·알림 지연·기록 정리 기능은 1.1.6과 같아요",
+  "releaseTag": "always-with-me-v1.1.7",
+  "publishedAt": "2026-12-28T18:49:01+09:00"
 }
