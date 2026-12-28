@@ -5,7 +5,7 @@
   "version": "1.0.11",
   "versionCode": 12,
   "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.11/nuri-cielnect-1.0.11-release.apk",
-  "sha256": "f474e048cd70250c610d2f18671ed29c95d1afc68c45a2de048a7ee15ef73741",
+  "sha256": "4237c8634c8b4ac0a1f03eb784a03ea469c6ce72cf0821603013423fb8e27113",
   "notes": "변경사항\n• 추가: 🎤 루아 버튼으로 말로 묻고 답을 들려줘요 — 기기 음성 인식·기기 TTS · 입모양 2프레임 립싱크\n• 추가: ⌨️ 글로 묻기 · 씨엘넥트 상담 로컬 답변 · ⚙ 내 음성 서버 주소(선택)\n• 유지: 해외직구·관부가세·환불 기준 기능은 1.0.10과 같아요",
   "releaseTag": "cielnect-v1.0.11",
   "publishedAt": "2026-12-28T18:49:01+09:00"
