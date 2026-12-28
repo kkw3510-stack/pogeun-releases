@@ -5,7 +5,7 @@
   "version": "1.0.13",
   "versionCode": 14,
   "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.13/nuri-inventory-public-1.0.13.apk",
-  "sha256": "464a49ca3a790ec8589135efaa62ab20093ea0552404e9723eb95834d8c1a9f4",
+  "sha256": "b59277e8686fc18c91d3cae885c23ceeb7f7c91181db029d7b437ec85357cb74",
   "notes": "변경사항\n• 수정: 업데이트 말풍선 아바타가 앱 아이콘 대신 나나 얼굴로 나오도록 고쳤어요\n• 추가: 업데이트 말풍선에서 나나가 안내 음성을 말하고 입 모양이 움직여요(🔊 다시 듣기 버튼)",
   "releaseTag": "storage-v1.0.13",
   "publishedAt": "2026-12-28T13:31:00+09:00"
