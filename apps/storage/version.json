@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.13",
-  "versionCode": 14,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.13/nuri-inventory-public-1.0.13.apk",
-  "sha256": "b59277e8686fc18c91d3cae885c23ceeb7f7c91181db029d7b437ec85357cb74",
-  "notes": "변경사항\n• 수정: 업데이트 말풍선 아바타가 앱 아이콘 대신 나나 얼굴로 나오도록 고쳤어요\n• 추가: 업데이트 말풍선에서 나나가 안내 음성을 말하고 입 모양이 움직여요(🔊 다시 듣기 버튼)",
-  "releaseTag": "storage-v1.0.13",
-  "publishedAt": "2026-12-28T13:31:00+09:00"
+  "version": "1.0.14",
+  "versionCode": 15,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.14/nuri-inventory-public-1.0.14.apk",
+  "sha256": "be53b5454fbe88334ec9e2554fa0851576cd2065f56af26f8cc0dfc9d6349dbf",
+  "notes": "변경사항\n• 추가: 3D 방을 여러 개로 나누고 방 탭으로 바로 전환해요\n• 추가: 방 모양 편집에서 직사각형·긴 복도형·ㄱ자형, 방 크기, 문·창문, 책상·냉장고·싱크대 같은 가구를 직접 놓아요\n• 추가: 문에 다른 방을 연결해 두면 3D·도면에서 문을 눌러 그 방으로 바로 이동해요\n• 추가: 방 사진·JSON 초안은 지금 구조를 덮어쓰지 않고 비교해 고른 항목만 다듬어요\n• 추가: 화면에 떠 있는 나나 버튼으로 부족·보증 D-30·대여 반납·선반 밖 물건을 한 줄로 듣고 바로 이동해요\n• 수정: 상단 헤더가 상태바 아래에서 잘리지 않게 안전 여백을 넣었어요",
+  "releaseTag": "storage-v1.0.14",
+  "publishedAt": "2026-12-28T15:05:00+09:00"
 }
