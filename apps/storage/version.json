@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.10",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.10/nuri-inventory-public-1.0.10.apk",
-  "sha256": "a5991843b55e8b695a53d4d3f9b281a6ab09347e56778ad316ef7b94344de31f",
-  "notes": "변경사항\n• 추가: 보관 위치를 방 > 가구/선반 > 박스처럼 단계별로 적을 수 있어요 (예전 한 단계 위치는 그대로)\n• 추가: 위치 필터에서 방을 고르면 하위 칸 물건까지 함께 보여요 · 상세에 경로 조각\n• 추가: 설정 › 내보내기 › 「가계부용 CSV 저장」 — 포근한 가계부 명세서 가져오기에 그대로 넣는 CSV(거래일자·내용·분류·금액·메모)",
-  "releaseTag": "storage-v1.0.10",
-  "publishedAt": "2026-12-27T13:30:28+09:00"
+  "version": "1.0.11",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.11/nuri-inventory-public-1.0.11.apk",
+  "sha256": "3a376a4a8f95b85950fe8838a2b7fe850dd594058bdaddabbe97335cf06db77e",
+  "notes": "변경사항\n• 추가: 가격·교체가 통화를 원화·달러·엔·위안·유로·파운드에서 바로 골라 외화로 입력 — 원화 환산 미리보기·배송비·관부가세 포함 원화 총액·환율 기준일 안내\n• 추가: 3D 방에 '3D | 도면' 전환 — 위가 열린 아이소메트릭 평면도(흰 벽·검정 상단 캡·우드 바닥·구역 파티션)\n• 추가: 부족·점검 물건 3D/도면 하이라이트(빨간·주황 테두리와 반짝임·! 배지) · 파란 + 핀으로 선반 시트와 칸별 '여기에 추가'\n• 추가: 원화 환산 금액 라벨·히트맵 토글 — 외화 물건도 환산가 기준으로 선반별 금액 표시\n• 추가: 물건 상세 '빠른 이동' 칩 — 자주 쓰는 위치로 한 번에 이동하고 되돌리기\n• 개선: 동기화 실패를 한글로 안내 — 서버가 모르는 항목을 한글 이름과 해당 물건까지 짚어 표시\n• 수정: 분류 줄 '품목' 개수가 화면 끝에서 잘리던 문제를 제목 옆 배지로 정리\n• 수정: 교체가·영수증 사진·영수증 메모·점검 주기·마지막 점검일을 백업 가져오기에서도 안전하게 보존",
+  "releaseTag": "storage-v1.0.11",
+  "publishedAt": "2026-12-28T10:15:00+09:00"
 }
