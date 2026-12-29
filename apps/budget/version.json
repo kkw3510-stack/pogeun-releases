@@ -2,11 +2,11 @@
   "app": "budget",
   "name": "포근한 가계부",
   "packageId": "com.nuri.budget.public",
-  "version": "1.0.17",
-  "versionCode": 18,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.17/nuri-budget-public-1.0.17.apk",
-  "sha256": "fc159dbe6d0b37c9927c021707af548e97a3fedc240927e1e39a9c64368e45b0",
-  "notes": "변경사항\n• 추가: 🎤 모카 버튼으로 말로 묻고 기기 TTS로 답을 들려줘요 — 기기 음성 인식 · 입모양 2프레임 립싱크\n• 추가: ⌨️ 글로 묻기 · 오늘 지출·이번 달·한도·목표·대출을 이 기기 장부로 답해요\n• 유지: 인터넷 권한 0개(완전 오프라인)·가계부 기능은 1.0.16과 같아요",
-  "releaseTag": "budget-v1.0.17",
-  "publishedAt": "2026-12-28T18:49:01+09:00"
+  "version": "1.0.18",
+  "versionCode": 19,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/budget-v1.0.18/nuri-budget-public-1.0.18.apk",
+  "sha256": "695e45a2717feb6dc00914b909ee1a27ce5ac1f3c0473b741e5f3b99179f38c0",
+  "notes": "변경사항\n• 추가: 모카 플로팅 — 끌어서 화면 어디든 옮기고 그 자리에 저장해요(채팅 탭에서는 자동 숨김)\n• 추가: 탭하면 장부에서 새로 만든 인사와 함께 바로 묻기 입력칸이 열리고, 보내면 그 자리에서 미니 채팅으로 답해요\n• 개선: 하단 탭을 5개로 — '모카와 대화하기' 탭(받침 자동 와/과, 320dp 한 줄) · 소프트 키보드가 뜨면 하단 탭·추천 칩을 숨기고 입력칸을 키보드 바로 위로 올려요\n• 수정: 답이 저장되지 않은 질문은 지금 장부로 답을 채워요 · 인터넷 권한 0개(완전 오프라인) 유지",
+  "releaseTag": "budget-v1.0.18",
+  "publishedAt": "2026-12-29T21:37:35+09:00"
 }
