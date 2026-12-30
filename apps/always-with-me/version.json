@@ -2,11 +2,11 @@
   "app": "always-with-me",
   "name": "언제나 내품에",
   "packageId": "com.nuri.alwayswithme",
-  "version": "1.1.8",
-  "versionCode": 118,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.8/pogeun-always-with-me-1.1.8.apk",
-  "sha256": "9670555a42874b30727ffea9aeac844e4f0d269e8573a13870a19ea041dc0ee1",
-  "notes": "변경사항\n• 추가: 내품에 도우미 플로팅 — 끌어서 옮기면 위치를 기억해요(앱 화면 위에만 · 별도 권한 없음)\n• 추가: 누르면 인사·미니 채팅·전체 채팅 화면(대화가 이어져요)·추천 질문 칩\n• 개선: 인사·감사·누구야 대화를 매번 다른 해요체로 · 규칙 답변도 해요체로 답해요\n• 개선: 삼성 키보드가 열려도 입력칸·보내기가 키보드 위에 보여요\n• 유지: 안전 구역·알림 지연·기록 정리 기능은 1.1.7과 같아요",
-  "releaseTag": "always-with-me-v1.1.8",
-  "publishedAt": "2026-12-30T12:06:44+09:00"
+  "version": "1.1.9",
+  "versionCode": 119,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.9/pogeun-always-with-me-1.1.9.apk",
+  "sha256": "2149db4b1ffe8d36a6646934371cdce4be44a09ade357a9f596e57179e63f076",
+  "notes": "변경사항\n• 추가: 내품에 도우미 플로팅 — 끌어서 옮기면 위치를 기억해요(앱 화면 위에만 · 별도 권한 없음)\n• 추가: 누르면 인사·미니 채팅·전체 채팅 화면(대화가 이어져요)·추천 질문 칩\n• 개선: 인사·감사·누구야 대화를 매번 다른 해요체로 · 규칙 답변도 해요체로 답해요\n• 개선: 삼성 키보드가 열려도 입력칸·보내기가 키보드 위에 보여요 · 오늘의 위치 요약을 둥근 카드로 다듬었어요\n• 유지: 안전 구역·알림 지연·기록 정리 기능은 1.1.7과 같아요",
+  "releaseTag": "always-with-me-v1.1.9",
+  "publishedAt": "2026-12-30T12:18:07+09:00"
 }
