@@ -2,11 +2,11 @@
   "app": "app-cleaner",
   "name": "포근한 정리함",
   "packageId": "com.nuri.appcleaner",
-  "version": "1.1.7",
-  "versionCode": 9,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.7/pogeun-app-cleaner-1.1.7.apk",
-  "sha256": "e79dae0fc666c2469dd50566781b2a3f671ca57f5342d9451860155f016c8c14",
-  "notes": "변경사항\n• 추가: 🎤 정리함 요정 버튼으로 말로 묻고 답을 들려줘요 — 기기 음성 인식·기기 TTS · 입모양 2프레임 립싱크\n• 추가: ⌨️ 글로 묻기 · 정리현황 로컬 답변(AiRules) · ⚙ 내 음성 서버 주소(선택)\n• 유지: 한 장씩 스와이프 정리·폴더 용량 기능은 1.1.6과 같아요",
-  "releaseTag": "app-cleaner-v1.1.7",
-  "publishedAt": "2026-12-28T18:49:01+09:00"
+  "version": "1.1.8",
+  "versionCode": 10,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.8/pogeun-app-cleaner-1.1.8.apk",
+  "sha256": "eede01f7fd6aebddbe1587812591ddcace4a115da3e45e3d4082ffeb7912f5d7",
+  "notes": "변경사항\n• 추가: 정리함 요정 플로팅 — 끌어서 옮기면 위치를 기억해요(앱 화면 위에만 · 별도 권한 없음)\n• 추가: 누르면 인사·미니 채팅·전체 채팅 화면(대화가 이어져요)·추천 질문 칩\n• 개선: 인사·감사·누구야 대화를 매번 다른 해요체로 · 규칙 답변도 해요체로 답해요\n• 개선: 삼성 키보드가 열려도 입력칸·보내기가 키보드 위에 보여요\n• 유지: 한 장씩 스와이프 정리·폴더 용량 기능은 1.1.7과 같아요",
+  "releaseTag": "app-cleaner-v1.1.8",
+  "publishedAt": "2026-12-30T12:06:38+09:00"
 }
