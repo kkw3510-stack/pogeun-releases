@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.20",
-  "versionCode": 21,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.20/nuri-inventory-public-1.0.20.apk",
-  "sha256": "a241b394a9106d4d54f2a39962d78ae159235de21f1a0b4c3a3c1a38c14a74e9",
-  "notes": "변경사항\n• 추가: 앱에 기본 업데이트 주소를 넣어 설정 없이도 새 버전을 스스로 확인해요 (공개 GitHub 릴리스)\n• 개선: 새 버전을 앱 안에서 바로 내려받아 해시·서명·패키지·버전을 확인한 뒤 설치 화면을 열어요\n• 수정: 나나 안내 음성이 첫 열림부터 지금 인사 문장을 그대로 읽어요 (옛 고정 녹음 제거)\n• 개선: 업데이트 확인이 실패했을 때 3시간 동안 다시 묻지 못하던 문제를 고쳤어요",
-  "releaseTag": "storage-v1.0.20",
-  "publishedAt": "2026-12-31T09:15:00+09:00"
+  "version": "1.0.21",
+  "versionCode": 22,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.21/nuri-inventory-public-1.0.21.apk",
+  "sha256": "3af7c45bb65c53e17962230d2d92eecee358ccd7782e705adc3d9cd7cabbf179",
+  "notes": "변경사항\n• 추가: 도우미에게 말로 위치를 관리해요 — “위치에 드레스룸 추가해줘”, “방 목록 보여줘”, “드레스룸 이름을 침실로 바꿔줘”\n• 추가: 위치 삭제는 확인 카드에서 [네, 뺄게요]를 눌러야만 목록에서 빠져요 (물건은 지워지지 않아요)\n• 개선: 새로 추가한 위치가 대화 아래 위치 칩에 바로 보여요\n• 수정: 도우미 안내 음성을 원래 목록으로 되돌렸어요 — 첫 열림부터 끝까지 같은 목소리, 문장과 소리가 같아요",
+  "releaseTag": "storage-v1.0.21",
+  "publishedAt": "2026-12-31T16:55:00+09:00"
 }
