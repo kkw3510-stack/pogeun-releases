@@ -2,11 +2,11 @@
   "app": "akangbbo",
   "name": "아캉뽀",
   "packageId": "com.nuri.akangbbo",
-  "version": "1.0.18",
-  "versionCode": 19,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.18/nuri-akangbbo-1.0.18.apk",
-  "sha256": "8bf5f5078cafc2ec2940ff79e4d3c77ff08db97e5b6b49f69f3e712a48df2e35",
-  "notes": "변경사항\n• 추가: 채팅 화면 → 최근 12개만 보여요\n• 추가: [이전 기록 보기 (N개 더)] → 20개씩 더 펼쳐요\n• 추가: [최근 대화만 보기 (접기)] → 다시 최근 12개만 보여요\n• 추가: 상담 건(티켓 ID · 주문번호 · 날짜 · 상태 · 담당자)별로 대화를 따로 저장해요\n• 추가: 마이 › 상담 내역 → 지난 상담 대화 전체를 다시 볼 수 있어요\n• 수정: 담당자 말풍선 위 이름표 → 담당자 이름으로 보여요\n• 추가: 기저귀 카테고리 상단 → 루미 6타입 기저귀 가이드 배너가 보여요\n• 추가: 상품 상세 가격 아래 [내 타입 확인하기 ▾] → 누르면 6타입 가이드가 펼쳐져요\n• 유지: 저장된 대화는 지우지 않아요",
-  "releaseTag": "akangbbo-v1.0.18",
-  "publishedAt": "2026-12-31T22:25:00+09:00"
+  "version": "1.0.19",
+  "versionCode": 20,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.19/nuri-akangbbo-1.0.19.apk",
+  "sha256": "946e76548a4cca8e37546901dbc0adc0d45a5037fd9b24dfdb937e602925cc7b",
+  "notes": "변경사항\n• 변경: 루미 동그라미 배지 → 투명 요정 누끼로 변경됐어요 · 요정 가루·입모양 변화 · 설정 › 캐릭터 움직임 ON/OFF",
+  "releaseTag": "akangbbo-v1.0.19",
+  "publishedAt": "2026-12-31T23:55:00+09:00"
 }
