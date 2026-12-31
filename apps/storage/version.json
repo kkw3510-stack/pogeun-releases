@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.21",
-  "versionCode": 22,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.21/nuri-inventory-public-1.0.21.apk",
-  "sha256": "b5253b6a2b68d652d834cc0fa673fd4b0f74630c58eb46f97423854cc455a58f",
-  "notes": "변경사항\n• 추가: 도우미에게 말로 위치를 관리해요 — “위치에 드레스룸 추가해줘”, “방 목록 보여줘”, “드레스룸 이름을 침실로 바꿔줘”\n• 추가: 위치 삭제는 확인 카드에서 [네, 뺄게요]를 눌러야만 목록에서 빠져요 (물건은 지워지지 않아요)\n• 개선: 새로 추가한 위치가 대화 아래 위치 칩에 바로 보여요\n• 수정: 도우미 안내 음성을 원래 목록으로 되돌렸어요 — 첫 열림부터 끝까지 같은 목소리, 문장과 소리가 같아요",
-  "releaseTag": "storage-v1.0.21",
-  "publishedAt": "2026-12-31T16:55:00+09:00"
+  "version": "1.0.22",
+  "versionCode": 23,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.22/nuri-inventory-public-1.0.22.apk",
+  "sha256": "7eb8ec502971901280ec762bbfe48cce70c5ae954832bc2818862fa66c1288eb",
+  "notes": "변경사항\n• 개선: 대화 화면이 최근 12개만 보여 스크롤이 짧아졌어요 — 최신 대화가 바로 보여요\n• 추가: 채팅 맨 위 [이전 기록 보기 (N개 더)]를 누르면 이전 대화를 20개씩 더 펼쳐 볼 수 있어요\n• 추가: 다 펼치면 [최근 대화만 보기 (접기)]로 다시 최근 12개만 볼 수 있어요\n• 유지: 펼쳐도 보던 대화 위치 그대로 · 저장된 대화 기록은 하나도 지워지지 않아요",
+  "releaseTag": "storage-v1.0.22",
+  "publishedAt": "2026-12-31T20:20:00+09:00"
 }
