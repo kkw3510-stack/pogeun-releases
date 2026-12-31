@@ -2,11 +2,11 @@
   "app": "cielnect",
   "name": "씨엘넥트",
   "packageId": "com.nuri.cielnect",
-  "version": "1.0.17",
-  "versionCode": 18,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.17/nuri-cielnect-1.0.17-release.apk",
-  "sha256": "be9129d72039de61bcf36400138afea374b6d0a1e3c947b3ff182d3edc897dd3",
-  "notes": "변경사항\n• 추가: [주요] 채팅 화면 → 최근 12개만 보여요\n• 추가: [이전 기록 보기 (N개 더)] → 20개씩 더 펼쳐요\n• 추가: [최근 대화만 보기 (접기)] → 다시 최근 12개만 보여요\n• 추가: 상담 건(티켓 ID · 주문번호 · 날짜 · 상태 · 담당자)별로 대화를 따로 저장해요\n• 추가: 마이 › 상담 내역 → 지난 상담 대화 전체를 다시 볼 수 있어요\n• 유지: 저장된 대화는 지우지 않아요",
-  "releaseTag": "cielnect-v1.0.17",
-  "publishedAt": "2026-12-31T22:25:00+09:00"
+  "version": "1.0.18",
+  "versionCode": 19,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/cielnect-v1.0.18/nuri-cielnect-1.0.18-release.apk",
+  "sha256": "b3eb6eff51bfae63999be1bfd89a1a5d8ddc1e8a6df8abbf75b4dc8c417373d2",
+  "notes": "변경사항\n• 변경: 씨엘넥트 1.0.17 → 1.0.18로 변경됐어요",
+  "releaseTag": "cielnect-v1.0.18",
+  "publishedAt": "2026-12-31T23:58:00+09:00"
 }
