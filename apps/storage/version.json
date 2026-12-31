@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.19",
-  "versionCode": 20,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.19/nuri-inventory-public-1.0.19.apk",
-  "sha256": "c7c60d6f598accb94c5d5a589f94f69f25d1f2af130ef298399907259ec057ad",
-  "notes": "변경사항\n• 수정: 소프트 키보드를 열어도 전체 화면 채팅·플로팅 미니 채팅의 입력칸과 전송 버튼이 키보드 바로 위에 보여요 (삼성 키보드 실기기 가림 해결)\n• 수정: “안녕”·“안녕하세요”·“고마워”·“누구야”·“뭐해” 같은 인사와 잡담이 물건 검색 실패로 빠지지 않고 매번 다른 해요체 인사로 답해요\n• 개선: 나나 안내 음성이 고정 녹음 대신 지금 말풍선에 보이는 인사 문장을 그대로 읽어요\n• 수정: 지난번 복구한 질문에 붙던 “답이 저장되지 않았던 질문이라…” 안내가 다시 열 때 계속 남지 않게 정리했어요\n• 수정: 하단 + 버튼이 ‘나나와 대화하기’ 탭과 겹치지 않게 정렬을 맞췄어요\n• 수정: 나나 목록 답변 트리·하단 탭 라벨·미응답 복구는 그대로 유지돼요",
-  "releaseTag": "storage-v1.0.19",
-  "publishedAt": "2026-12-30T08:30:00+09:00"
+  "version": "1.0.20",
+  "versionCode": 21,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.20/nuri-inventory-public-1.0.20.apk",
+  "sha256": "a241b394a9106d4d54f2a39962d78ae159235de21f1a0b4c3a3c1a38c14a74e9",
+  "notes": "변경사항\n• 추가: 앱에 기본 업데이트 주소를 넣어 설정 없이도 새 버전을 스스로 확인해요 (공개 GitHub 릴리스)\n• 개선: 새 버전을 앱 안에서 바로 내려받아 해시·서명·패키지·버전을 확인한 뒤 설치 화면을 열어요\n• 수정: 나나 안내 음성이 첫 열림부터 지금 인사 문장을 그대로 읽어요 (옛 고정 녹음 제거)\n• 개선: 업데이트 확인이 실패했을 때 3시간 동안 다시 묻지 못하던 문제를 고쳤어요",
+  "releaseTag": "storage-v1.0.20",
+  "publishedAt": "2026-12-31T09:15:00+09:00"
 }
