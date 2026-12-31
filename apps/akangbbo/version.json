@@ -2,11 +2,11 @@
   "app": "akangbbo",
   "name": "아캉뽀",
   "packageId": "com.nuri.akangbbo",
-  "version": "1.0.19",
-  "versionCode": 20,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.19/nuri-akangbbo-1.0.19.apk",
-  "sha256": "946e76548a4cca8e37546901dbc0adc0d45a5037fd9b24dfdb937e602925cc7b",
-  "notes": "변경사항\n• 변경: 루미 동그라미 배지 → 투명 요정 누끼로 변경됐어요 · 요정 가루·입모양 변화 · 설정 › 캐릭터 움직임 ON/OFF",
-  "releaseTag": "akangbbo-v1.0.19",
-  "publishedAt": "2026-12-31T23:55:00+09:00"
+  "version": "1.0.20",
+  "versionCode": 21,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.20/nuri-akangbbo-1.0.20.apk",
+  "sha256": "e7352e43b0e75e9af8b49e32d199bdd698205703f20652fb1f58ebc22671923c",
+  "notes": "아캉뽀 1.0.19 → 1.0.20로 변경됐어요",
+  "releaseTag": "akangbbo-v1.0.20",
+  "publishedAt": "2026-01-01T01:42:00+09:00"
 }
