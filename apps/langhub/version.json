@@ -2,11 +2,11 @@
   "app": "langhub",
   "name": "포근한 언어숲",
   "packageId": "com.nuri.pogeun.langhub",
-  "version": "1.0.8",
-  "versionCode": 9,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.8/pogeun-langhub-1.0.8.apk",
-  "sha256": "89e54ea4b8087454ac7851c93bbdd19bc16ee8fb8c42a828cad91f8d0de9a227",
-  "notes": "변경사항\n• 추가: 언어숲 도우미 플로팅 — 끌어서 옮기면 위치를 기억해요(앱 화면 위에만 · 별도 권한 없음)\n• 추가: 누르면 인사·미니 채팅·전체 채팅 화면(대화가 이어져요)·추천 질문 칩\n• 개선: 인사·감사·누구야·안녕 대화에 시간대와 학습 기록을 담아 매번 다르게 해요체로 답해요\n• 개선: 삼성 키보드가 열려도 입력칸·보내기가 키보드 위에 보여요\n• 유지: FSRS 복습·기억률 그래프·TSV 가져오기 기능은 1.0.7과 같아요",
-  "releaseTag": "langhub-v1.0.8",
-  "publishedAt": "2026-12-30T12:06:32+09:00"
+  "version": "1.0.9",
+  "versionCode": 10,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/langhub-v1.0.9/pogeun-langhub-1.0.9.apk",
+  "sha256": "aecf847d1d399a0eebec26e08f78db6df0513f96bda926b61129d258bbfd9f3f",
+  "notes": "변경사항\n• 추가: 앱 안에서 바로 새 버전 설치 — 업데이트 확인 → 앱이 직접 APK를 내려받아 SHA-256·패키지·버전·서명을 확인한 뒤 설치 창을 열어요(스토어 출시 때 1줄 설정으로 끌 수 있어요)\n• 개선: 알 수 없는 앱 설치 권한이 없으면 안내 후 설정 화면으로 이동하고, 돌아오면 이어서 설치해요\n• 유지: FSRS 복습·기억률 그래프·TSV 가져오기·언어숲 도우미 기능은 1.0.8과 같아요",
+  "releaseTag": "langhub-v1.0.9",
+  "publishedAt": "2026-12-31T09:59:20+09:00"
 }

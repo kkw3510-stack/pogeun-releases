@@ -2,11 +2,11 @@
   "app": "always-with-me",
   "name": "언제나 내품에",
   "packageId": "com.nuri.alwayswithme",
-  "version": "1.1.9",
-  "versionCode": 119,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.9/pogeun-always-with-me-1.1.9.apk",
-  "sha256": "2149db4b1ffe8d36a6646934371cdce4be44a09ade357a9f596e57179e63f076",
-  "notes": "변경사항\n• 추가: 내품에 도우미 플로팅 — 끌어서 옮기면 위치를 기억해요(앱 화면 위에만 · 별도 권한 없음)\n• 추가: 누르면 인사·미니 채팅·전체 채팅 화면(대화가 이어져요)·추천 질문 칩\n• 개선: 인사·감사·누구야 대화를 매번 다른 해요체로 · 규칙 답변도 해요체로 답해요\n• 개선: 삼성 키보드가 열려도 입력칸·보내기가 키보드 위에 보여요 · 오늘의 위치 요약을 둥근 카드로 다듬었어요\n• 유지: 안전 구역·알림 지연·기록 정리 기능은 1.1.7과 같아요",
-  "releaseTag": "always-with-me-v1.1.9",
-  "publishedAt": "2026-12-30T12:18:07+09:00"
+  "version": "1.1.10",
+  "versionCode": 120,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.10/pogeun-always-with-me-1.1.10.apk",
+  "sha256": "1489fbbb2aaf627c97b999e17917a972185e178cb0f9ec384e87920af2c1db81",
+  "notes": "변경사항\n• 추가: 앱 안에서 바로 새 버전 설치(배포용) — 업데이트 확인 → 앱이 직접 APK를 내려받아 SHA-256·패키지·버전·서명을 확인한 뒤 설치 창을 열어요(스토어 출시 때 1줄 설정으로 끌 수 있어요)\n• 개선: 알 수 없는 앱 설치 권한이 없으면 안내 후 설정 화면으로 이동하고, 돌아오면 이어서 설치해요\n• 유지: 안전 구역·알림 지연·기록 정리·내품에 도우미 기능은 1.1.9와 같아요",
+  "releaseTag": "always-with-me-v1.1.10",
+  "publishedAt": "2026-12-31T09:59:20+09:00"
 }
