@@ -2,11 +2,11 @@
   "app": "akangbbo",
   "name": "아캉뽀",
   "packageId": "com.nuri.akangbbo",
-  "version": "1.0.20",
-  "versionCode": 21,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.20/nuri-akangbbo-1.0.20.apk",
-  "sha256": "e7352e43b0e75e9af8b49e32d199bdd698205703f20652fb1f58ebc22671923c",
-  "notes": "아캉뽀 1.0.19 → 1.0.20로 변경됐어요",
-  "releaseTag": "akangbbo-v1.0.20",
-  "publishedAt": "2026-01-01T01:42:00+09:00"
+  "version": "1.0.21",
+  "versionCode": 22,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.21/nuri-akangbbo-1.0.21.apk",
+  "sha256": "007be8bc91fe679a338e2ae62dff7aae6ebc63dd04077d3cf82064c2e408b516",
+  "notes": "아캉뽀 1.0.20 → 1.0.21로 변경됐어요",
+  "releaseTag": "akangbbo-v1.0.21",
+  "publishedAt": "2027-01-01T07:25:00+09:00"
 }
