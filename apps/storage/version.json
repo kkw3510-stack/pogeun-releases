@@ -5,7 +5,7 @@
   "version": "1.0.21",
   "versionCode": 22,
   "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.21/nuri-inventory-public-1.0.21.apk",
-  "sha256": "3af7c45bb65c53e17962230d2d92eecee358ccd7782e705adc3d9cd7cabbf179",
+  "sha256": "b5253b6a2b68d652d834cc0fa673fd4b0f74630c58eb46f97423854cc455a58f",
   "notes": "변경사항\n• 추가: 도우미에게 말로 위치를 관리해요 — “위치에 드레스룸 추가해줘”, “방 목록 보여줘”, “드레스룸 이름을 침실로 바꿔줘”\n• 추가: 위치 삭제는 확인 카드에서 [네, 뺄게요]를 눌러야만 목록에서 빠져요 (물건은 지워지지 않아요)\n• 개선: 새로 추가한 위치가 대화 아래 위치 칩에 바로 보여요\n• 수정: 도우미 안내 음성을 원래 목록으로 되돌렸어요 — 첫 열림부터 끝까지 같은 목소리, 문장과 소리가 같아요",
   "releaseTag": "storage-v1.0.21",
   "publishedAt": "2026-12-31T16:55:00+09:00"
