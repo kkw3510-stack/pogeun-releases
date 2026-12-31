@@ -2,11 +2,11 @@
   "app": "app-cleaner",
   "name": "포근한 정리함",
   "packageId": "com.nuri.appcleaner",
-  "version": "1.1.9",
-  "versionCode": 11,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.9/pogeun-app-cleaner-1.1.9.apk",
-  "sha256": "8e83519ac539a40172157652f692818feead3c9f5a2ec6636fc3e0eacdd565ec",
-  "notes": "변경사항\n• 추가: 앱 안에서 바로 새 버전 설치 — 업데이트 확인 → 앱이 직접 APK를 내려받아 SHA-256·패키지·버전·서명을 확인한 뒤 설치 창을 열어요(스토어 출시 때 1줄 설정으로 끌 수 있어요)\n• 개선: 알 수 없는 앱 설치 권한이 없으면 안내 후 설정 화면으로 이동하고, 돌아오면 이어서 설치해요\n• 유지: 한 장씩 스와이프 정리·폴더 용량·정리함 요정 기능은 1.1.8과 같아요",
-  "releaseTag": "app-cleaner-v1.1.9",
-  "publishedAt": "2026-12-31T09:59:20+09:00"
+  "version": "1.1.10",
+  "versionCode": 12,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.10/pogeun-app-cleaner-1.1.10.apk",
+  "sha256": "046f45a207513155e3eae2bd7b5e2145631dd111d226ebd5ce19949a9b59efb6",
+  "notes": "변경사항\n• 추가: 전체 채팅 화면 → 최근 12개만 보여요\n• 추가: [이전 기록 보기 (N개 더)] → 20개씩 더 펼쳐요\n• 추가: [최근 대화만 보기 (접기)] → 다시 최근 12개만 보여요\n• 유지: 저장된 대화는 지우지 않아요",
+  "releaseTag": "app-cleaner-v1.1.10",
+  "publishedAt": "2026-12-31T22:25:00+09:00"
 }
