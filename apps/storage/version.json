@@ -2,11 +2,11 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.22",
-  "versionCode": 23,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.22/nuri-inventory-public-1.0.22.apk",
-  "sha256": "7eb8ec502971901280ec762bbfe48cce70c5ae954832bc2818862fa66c1288eb",
-  "notes": "변경사항\n• 개선: 대화 화면이 최근 12개만 보여 스크롤이 짧아졌어요 — 최신 대화가 바로 보여요\n• 추가: 채팅 맨 위 [이전 기록 보기 (N개 더)]를 누르면 이전 대화를 20개씩 더 펼쳐 볼 수 있어요\n• 추가: 다 펼치면 [최근 대화만 보기 (접기)]로 다시 최근 12개만 볼 수 있어요\n• 유지: 펼쳐도 보던 대화 위치 그대로 · 저장된 대화 기록은 하나도 지워지지 않아요",
-  "releaseTag": "storage-v1.0.22",
-  "publishedAt": "2026-12-31T20:20:00+09:00"
+  "version": "1.0.23",
+  "versionCode": 24,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.23/nuri-inventory-public-1.0.23.apk",
+  "sha256": "ba806603f6d7d38b36b374f4e78a3dd007d03c41be5424e20594a66dc81e9960",
+  "notes": "포근한 수납장 1.0.22 → 1.0.23로 변경됐어요",
+  "releaseTag": "storage-v1.0.23",
+  "publishedAt": "2026-12-31T23:59:00+09:00"
 }
