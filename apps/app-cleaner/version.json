@@ -2,11 +2,11 @@
   "app": "app-cleaner",
   "name": "포근한 정리함",
   "packageId": "com.nuri.appcleaner",
-  "version": "1.1.10",
-  "versionCode": 12,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.1.10/pogeun-app-cleaner-1.1.10.apk",
-  "sha256": "046f45a207513155e3eae2bd7b5e2145631dd111d226ebd5ce19949a9b59efb6",
-  "notes": "변경사항\n• 추가: 전체 채팅 화면 → 최근 12개만 보여요\n• 추가: [이전 기록 보기 (N개 더)] → 20개씩 더 펼쳐요\n• 추가: [최근 대화만 보기 (접기)] → 다시 최근 12개만 보여요\n• 유지: 저장된 대화는 지우지 않아요",
-  "releaseTag": "app-cleaner-v1.1.10",
-  "publishedAt": "2026-12-31T22:25:00+09:00"
+  "version": "1.2.0",
+  "versionCode": 13,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.2.0/pogeun-app-cleaner-1.2.0.apk",
+  "sha256": "cd1d17c8208a46dd579720fec372b2ae2e3fa82035a1ac70b4eb77b98a360f5b",
+  "notes": "포근한 정리함 1.1.10 → 1.2.0로 변경됐어요",
+  "releaseTag": "app-cleaner-v1.2.0",
+  "publishedAt": "2026-01-01T01:27:00+09:00"
 }
