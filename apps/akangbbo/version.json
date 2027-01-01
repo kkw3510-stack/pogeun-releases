@@ -2,11 +2,12 @@
   "app": "akangbbo",
   "name": "아캉뽀",
   "packageId": "com.nuri.akangbbo",
-  "version": "1.0.21",
-  "versionCode": 22,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.21/nuri-akangbbo-1.0.21.apk",
-  "sha256": "b580c5175ef55a60c8fd6545c3d3866f55913d0a7f6118e33ecb2242b7ca4629",
-  "notes": "아캉뽀 1.0.20 → 1.0.21로 변경됐어요",
-  "releaseTag": "akangbbo-v1.0.21",
-  "publishedAt": "2027-01-01T07:25:00+09:00"
+  "version": "1.0.22",
+  "versionCode": 23,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/akangbbo-v1.0.22/nuri-akangbbo-1.0.22.apk",
+  "sha256": "ff7b823e5f9de880420b41eb8b93bc0860b93dc967dfe8b57e977208b5eed400",
+  "notes": "변경사항\n• 변경: 아캉뽀 1.0.21 → 1.0.22로 변경됐어요\n• 개선: 업데이트 안내 창의 전체 보기에서 이번 버전에 바뀐 내용을 쉬운 문장으로 빠짐없이 보여 줘요\n• 개선: 간략하게 보기에서는 같은 내용을 핵심만 짧게 줄여 보여 주고, 중요한 단어는 굵은 빨간색으로 강조해요\n• 수정: 전체 보기와 간략하게 보기가 버전 숫자 한 줄만 똑같이 보여 주던 문제를 고쳤어요",
+  "briefNotes": "핵심\n• 변경: 1.0.21 → **1.0.22** 변경\n• 개선: 전체 보기 **모든 변경사항** 안내\n• 개선: 간략 보기 **핵심만 + 굵은 빨간색** 강조\n• 수정: **한 줄만 보이던 안내** 수정",
+  "releaseTag": "akangbbo-v1.0.22",
+  "publishedAt": "2027-01-01T13:35:00+09:00"
 }

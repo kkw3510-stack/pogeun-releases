@@ -2,11 +2,12 @@
   "app": "always-with-me",
   "name": "언제나 내품에",
   "packageId": "com.nuri.alwayswithme",
-  "version": "1.1.11",
-  "versionCode": 121,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.11/pogeun-always-with-me-1.1.11.apk",
-  "sha256": "fe1f17e968ab435d833862da3ff166350f5c8db840d7d18b745df6a54f34b595",
-  "notes": "변경사항\n• 추가: 전체 채팅 화면 → 최근 12개만 보여요\n• 추가: [이전 기록 보기 (N개 더)] → 20개씩 더 펼쳐요\n• 추가: [최근 대화만 보기 (접기)] → 다시 최근 12개만 보여요\n• 유지: 저장된 대화는 지우지 않아요",
-  "releaseTag": "always-with-me-v1.1.11",
-  "publishedAt": "2026-12-31T22:25:00+09:00"
+  "version": "1.1.12",
+  "versionCode": 122,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/always-with-me-v1.1.12/pogeun-always-with-me-1.1.12.apk",
+  "sha256": "72558544de192cb982f970a74aad3ea0cbc6a28626c92de1e2750b33e7e5745e",
+  "notes": "변경사항\n• 변경: 언제나 내품에 1.1.11 → 1.1.12로 변경됐어요\n• 개선: 업데이트 안내 창의 전체 보기에서 이번 버전에 바뀐 내용을 쉬운 문장으로 빠짐없이 보여 줘요\n• 개선: 간략하게 보기에서는 같은 내용을 핵심만 짧게 줄여 보여 주고, 중요한 단어는 굵은 빨간색으로 강조해요\n• 수정: 전체 보기와 간략하게 보기가 버전 숫자 한 줄만 똑같이 보여 주던 문제를 고쳤어요",
+  "briefNotes": "핵심\n• 변경: 1.1.11 → **1.1.12** 변경\n• 개선: 전체 보기 **모든 변경사항** 안내\n• 개선: 간략 보기 **핵심만 + 굵은 빨간색** 강조\n• 수정: **한 줄만 보이던 안내** 수정",
+  "releaseTag": "always-with-me-v1.1.12",
+  "publishedAt": "2027-01-01T13:35:00+09:00"
 }

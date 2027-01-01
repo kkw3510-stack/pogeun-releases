@@ -2,11 +2,12 @@
   "app": "storage",
   "name": "포근한 수납장",
   "packageId": "com.nuri.pogeun.storage",
-  "version": "1.0.23",
-  "versionCode": 24,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.23/nuri-inventory-public-1.0.23.apk",
-  "sha256": "ba806603f6d7d38b36b374f4e78a3dd007d03c41be5424e20594a66dc81e9960",
-  "notes": "포근한 수납장 1.0.22 → 1.0.23로 변경됐어요",
-  "releaseTag": "storage-v1.0.23",
-  "publishedAt": "2026-12-31T23:59:00+09:00"
+  "version": "1.0.24",
+  "versionCode": 25,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/storage-v1.0.24/nuri-inventory-public-1.0.24.apk",
+  "sha256": "7e84c9fc086b4c81e3c11ad07d5235471cc657f1d1c9badb0ec96b9fc63f3944",
+  "notes": "변경사항\n• 변경: 포근한 수납장 1.0.23 → 1.0.24로 변경됐어요\n• 수정: 채팅창을 열었을 때 뒤에 있던 동그란 나나 아이콘이 겹쳐 보이던 문제를 고쳤어요\n• 수정: 채팅창 맨 위의 작은 프로필 사진이 반만 잘려 보이던 문제를 고쳤어요\n• 수정: \"그거 어디 있어?\"처럼 직전에 말한 물건을 가리키는 질문에 그 물건으로 바로 답해요\n• 추가: 업데이트 안내 창에 [전체 보기]와 [간략하게 보기] 탭이 생겼어요\n• 개선: 전체 보기에서는 바뀐 내용을 빠짐없이, 간략하게 보기에서는 핵심만 짧게 줄이고 중요한 단어는 굵은 빨간색으로 보여 줘요\n• 수정: 두 탭이 버전 숫자 한 줄만 똑같이 보여 주던 문제를 고쳤어요",
+  "briefNotes": "핵심\n• 변경: 1.0.23 → **1.0.24** 변경\n• 수정: **중복 나나 아이콘** 숨김\n• 수정: **프로필 사진 잘림** 수정\n• 수정: **\"그거\"** 질문 맥락 연결\n• 추가: 업데이트 창 **전체 보기 · 간략하게 보기** 탭\n• 개선: 간략 보기 **핵심 요약 + 굵은 빨간색** 강조\n• 수정: **한 줄만 보이던 안내** 수정",
+  "releaseTag": "storage-v1.0.24",
+  "publishedAt": "2027-01-01T13:35:00+09:00"
 }

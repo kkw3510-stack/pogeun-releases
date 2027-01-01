@@ -2,11 +2,12 @@
   "app": "app-cleaner",
   "name": "포근한 정리함",
   "packageId": "com.nuri.appcleaner",
-  "version": "1.2.0",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.2.0/pogeun-app-cleaner-1.2.0.apk",
-  "sha256": "cd1d17c8208a46dd579720fec372b2ae2e3fa82035a1ac70b4eb77b98a360f5b",
-  "notes": "포근한 정리함 1.1.10 → 1.2.0로 변경됐어요",
-  "releaseTag": "app-cleaner-v1.2.0",
-  "publishedAt": "2026-01-01T01:27:00+09:00"
+  "version": "1.2.1",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/kkw3510-stack/pogeun-releases/releases/download/app-cleaner-v1.2.1/pogeun-app-cleaner-1.2.1.apk",
+  "sha256": "f8be95e9e45c1a200ed3c35aca53f0e65bc62e1a83223b3c6810bc78417e583b",
+  "notes": "변경사항\n• 변경: 포근한 정리함 1.2.0 → 1.2.1로 변경됐어요\n• 개선: 업데이트 안내 창의 전체 보기에서 이번 버전에 바뀐 내용을 쉬운 문장으로 빠짐없이 보여 줘요\n• 개선: 간략하게 보기에서는 같은 내용을 핵심만 짧게 줄여 보여 주고, 중요한 단어는 굵은 빨간색으로 강조해요\n• 수정: 전체 보기와 간략하게 보기가 버전 숫자 한 줄만 똑같이 보여 주던 문제를 고쳤어요",
+  "briefNotes": "핵심\n• 변경: 1.2.0 → **1.2.1** 변경\n• 개선: 전체 보기 **모든 변경사항** 안내\n• 개선: 간략 보기 **핵심만 + 굵은 빨간색** 강조\n• 수정: **한 줄만 보이던 안내** 수정",
+  "releaseTag": "app-cleaner-v1.2.1",
+  "publishedAt": "2027-01-01T13:35:00+09:00"
 }
